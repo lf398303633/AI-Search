@@ -6363,7 +6363,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 21,
+    "heat": 20,
     "firstSeen": "2026-11-04T02:18:28.555Z",
     "fetchedAt": null,
     "tier": 2
@@ -12231,7 +12231,7 @@
       "anthropic",
       "Python"
     ],
-    "engagement": 11,
+    "engagement": 12,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -14153,7 +14153,7 @@
     "aiSelected": true,
     "origin": "rss:bensbites",
     "aiNote": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-11-06T02:24:12.749Z",
     "fetchedAt": null,
     "tier": 2
@@ -15777,12 +15777,12 @@
       "bot",
       "TypeScript"
     ],
-    "engagement": 951,
+    "engagement": 959,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-06T02:24:12.749Z",
     "fetchedAt": null,
     "tier": 2
@@ -16412,7 +16412,7 @@
     "aiSelected": true,
     "origin": "rss:anthropic",
     "aiNote": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-07T01:54:33.709Z",
     "fetchedAt": null,
     "tier": 1
@@ -17806,7 +17806,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-11-07T01:54:33.709Z",
     "fetchedAt": null,
     "tier": 2
@@ -18842,12 +18842,12 @@
       "ai-engineering",
       "JavaScript"
     ],
-    "engagement": 231,
+    "engagement": 233,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 23,
+    "heat": 24,
     "firstSeen": "2026-11-07T01:54:33.709Z",
     "fetchedAt": null,
     "tier": 2
@@ -19441,7 +19441,7 @@
   {
     "id": "gh-yanstd888-9routerx",
     "title": "yanstd888/9routerx",
-    "summary": "9RouterX (9R Next Go Generation): Single-binary Go AI router, LLM gateway & 20-40% token saver. Route Claude Code, Cursor & Codex across 334 providers, 28 OAuth…",
+    "summary": "9RouterX (9R Next Go Generation): Single-binary Go AI router, LLM gateway & 20-40% token saver. Route Claude Code, Cursor & Codex across 394 providers, 28 OAuth…",
     "source": "GitHub",
     "sourceUrl": "https://github.com/yanstd888/9routerx",
     "category": "ai-products",
@@ -19453,7 +19453,7 @@
       "ai-proxy",
       "Go"
     ],
-    "engagement": 283,
+    "engagement": 291,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -19925,7 +19925,7 @@
       "llm",
       "HTML"
     ],
-    "engagement": 2398,
+    "engagement": 2436,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -20634,7 +20634,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-09T01:43:14.393Z",
     "fetchedAt": null,
     "tier": 2
@@ -21675,7 +21675,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-10T04:05:47.785Z",
     "fetchedAt": null,
     "tier": 2
@@ -24401,8 +24401,8 @@
   },
   {
     "id": "rss:meta-ai-b1fc55df95",
-    "title": "AI FOR GOOD",
-    "summary": "AI FOR GOOD AI at Meta",
+    "title": "AI for Good",
+    "summary": "AI for Good AI at Meta",
     "source": "Meta AI",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA2T1lsVTZfMUZiUS1GV19SZjQ5MzRjcWtRdVAyblFZQlBPb2trcVhvRU53YXI2MmJfMWJqenRMR1NJNUVnYkYw?oc=5",
     "category": "ai-models",
@@ -24687,7 +24687,7 @@
     "aiSelected": true,
     "origin": "rss:msr",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-11T01:55:33.564Z",
     "fetchedAt": null,
     "tier": 1
@@ -24874,7 +24874,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-11T01:55:33.564Z",
     "fetchedAt": null,
     "tier": 1
@@ -25014,7 +25014,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 30,
+    "heat": 28,
     "firstSeen": "2026-11-11T01:55:33.564Z",
     "fetchedAt": null,
     "tier": 2
@@ -25230,7 +25230,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 28,
+    "heat": 26,
     "firstSeen": "2026-11-11T01:55:33.564Z",
     "fetchedAt": null,
     "tier": 2
@@ -25349,7 +25349,7 @@
     "aiSelected": true,
     "origin": "rss:bensbites",
     "aiNote": null,
-    "heat": 25,
+    "heat": 24,
     "firstSeen": "2026-11-11T01:55:33.564Z",
     "fetchedAt": null,
     "tier": 2
@@ -25536,7 +25536,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-11T01:55:33.564Z",
     "fetchedAt": null,
     "tier": 1
@@ -25689,7 +25689,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-11T01:55:33.564Z",
     "fetchedAt": null,
     "tier": 1
@@ -25799,7 +25799,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-11T01:55:33.564Z",
     "fetchedAt": null,
     "tier": 1
@@ -26236,7 +26236,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-11T01:55:33.564Z",
     "fetchedAt": null,
     "tier": 1
@@ -26393,7 +26393,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-11T01:55:33.564Z",
     "fetchedAt": null,
     "tier": 1
@@ -27535,12 +27535,12 @@
       "agents",
       "Python"
     ],
-    "engagement": 134,
+    "engagement": 135,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 19,
+    "heat": 20,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 2
@@ -28891,7 +28891,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 21,
+    "heat": 20,
     "firstSeen": "2026-11-12T02:56:59.691Z",
     "fetchedAt": null,
     "tier": 2
@@ -28980,7 +28980,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-11-12T02:56:59.691Z",
     "fetchedAt": null,
     "tier": 2
@@ -29710,7 +29710,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 25,
+    "heat": 24,
     "firstSeen": "2026-11-12T02:56:59.691Z",
     "fetchedAt": null,
     "tier": 2
@@ -30168,7 +30168,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 17,
+    "heat": 18,
     "firstSeen": "2026-11-12T02:56:59.691Z",
     "fetchedAt": null,
     "tier": 2
@@ -30274,7 +30274,7 @@
     "aiSelected": true,
     "origin": "rss:apple-ml",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-12T02:56:59.691Z",
     "fetchedAt": null,
     "tier": 1
@@ -30291,7 +30291,7 @@
     "aiSelected": true,
     "origin": "rss:apple-ml",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-12T02:56:59.691Z",
     "fetchedAt": null,
     "tier": 1
@@ -30308,7 +30308,7 @@
     "aiSelected": true,
     "origin": "rss:apple-ml",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-12T02:56:59.691Z",
     "fetchedAt": null,
     "tier": 1
@@ -30724,7 +30724,7 @@
       "image-generation",
       "Python"
     ],
-    "engagement": 484,
+    "engagement": 491,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -30991,12 +30991,12 @@
       "claude-code",
       "TypeScript"
     ],
-    "engagement": 237,
+    "engagement": 316,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 24,
+    "heat": 27,
     "firstSeen": "2026-11-12T02:56:59.691Z",
     "fetchedAt": null,
     "tier": 2
@@ -31126,7 +31126,7 @@
       "dsh",
       "JavaScript"
     ],
-    "engagement": 1012,
+    "engagement": 1070,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -31812,7 +31812,7 @@
     "aiSelected": true,
     "origin": "rss:msr",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-11-13T02:37:13.680Z",
     "fetchedAt": null,
     "tier": 1
@@ -31846,7 +31846,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-11-13T02:37:13.680Z",
     "fetchedAt": null,
     "tier": 1
@@ -32105,7 +32105,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-11-13T02:37:13.680Z",
     "fetchedAt": null,
     "tier": 1
@@ -32160,7 +32160,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-11-13T02:37:13.680Z",
     "fetchedAt": null,
     "tier": 2
@@ -32287,7 +32287,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-13T02:37:13.680Z",
     "fetchedAt": null,
     "tier": 2
@@ -32304,7 +32304,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-11-13T02:37:13.680Z",
     "fetchedAt": null,
     "tier": 1
@@ -32321,7 +32321,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-11-13T02:37:13.680Z",
     "fetchedAt": null,
     "tier": 1
@@ -33528,7 +33528,7 @@
       "chat",
       "TypeScript"
     ],
-    "engagement": 2119,
+    "engagement": 2136,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -34622,7 +34622,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 27,
+    "heat": 26,
     "firstSeen": "2026-11-14T02:25:43.088Z",
     "fetchedAt": null,
     "tier": 2
@@ -35803,7 +35803,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 18,
+    "heat": 17,
     "firstSeen": "2026-11-14T02:25:43.088Z",
     "fetchedAt": null,
     "tier": 2
@@ -35820,7 +35820,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-11-14T02:25:43.088Z",
     "fetchedAt": null,
     "tier": 1
@@ -35837,7 +35837,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-11-14T02:25:43.088Z",
     "fetchedAt": null,
     "tier": 1
@@ -36765,7 +36765,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-14T02:25:43.088Z",
     "fetchedAt": null,
     "tier": 1
@@ -36939,12 +36939,12 @@
       "ios",
       "Go"
     ],
-    "engagement": 2892,
+    "engagement": 2938,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-14T02:25:43.088Z",
     "fetchedAt": null,
     "tier": 2
@@ -37744,7 +37744,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-11-15T01:53:13.317Z",
     "fetchedAt": null,
     "tier": 2
@@ -37858,7 +37858,7 @@
     "aiSelected": true,
     "origin": "rss:interconnects",
     "aiNote": null,
-    "heat": 26,
+    "heat": 25,
     "firstSeen": "2026-11-15T01:53:13.317Z",
     "fetchedAt": null,
     "tier": 2
@@ -38565,7 +38565,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-11-16T02:02:12.253Z",
     "fetchedAt": null,
     "tier": 2
@@ -38590,7 +38590,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-11-16T02:02:12.253Z",
     "fetchedAt": null,
     "tier": 2
@@ -38615,7 +38615,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-11-30T03:25:21.469Z",
     "fetchedAt": null,
     "tier": 2
@@ -38640,7 +38640,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-11-16T02:02:12.253Z",
     "fetchedAt": null,
     "tier": 2
@@ -38690,7 +38690,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-11-16T02:02:12.253Z",
     "fetchedAt": null,
     "tier": 2
@@ -38715,7 +38715,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-11-16T02:02:12.253Z",
     "fetchedAt": null,
     "tier": 2
@@ -39531,7 +39531,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 27,
+    "heat": 26,
     "firstSeen": "2026-11-17T04:28:32.281Z",
     "fetchedAt": null,
     "tier": 2
@@ -39637,7 +39637,7 @@
     "aiSelected": true,
     "origin": "rss:nvidia",
     "aiNote": null,
-    "heat": 37,
+    "heat": 36,
     "firstSeen": "2026-11-17T04:28:32.281Z",
     "fetchedAt": null,
     "tier": 1
@@ -39845,7 +39845,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 18,
+    "heat": 19,
     "firstSeen": "2026-11-17T04:28:32.281Z",
     "fetchedAt": null,
     "tier": 2
@@ -39947,7 +39947,7 @@
     "aiSelected": true,
     "origin": "rss:msr",
     "aiNote": null,
-    "heat": 37,
+    "heat": 36,
     "firstSeen": "2026-11-17T04:28:32.281Z",
     "fetchedAt": null,
     "tier": 1
@@ -40516,7 +40516,7 @@
     "aiSelected": true,
     "origin": "rss:importai",
     "aiNote": null,
-    "heat": 27,
+    "heat": 26,
     "firstSeen": "2026-11-17T04:28:32.281Z",
     "fetchedAt": null,
     "tier": 2
@@ -40533,7 +40533,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 37,
+    "heat": 36,
     "firstSeen": "2026-11-17T04:28:32.281Z",
     "fetchedAt": null,
     "tier": 1
@@ -41116,7 +41116,7 @@
       "worktrees",
       "Rust"
     ],
-    "engagement": 366,
+    "engagement": 381,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -42282,7 +42282,7 @@
     "aiSelected": true,
     "origin": "rss:apple-ml",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-17T04:28:32.281Z",
     "fetchedAt": null,
     "tier": 1
@@ -42299,7 +42299,7 @@
     "aiSelected": true,
     "origin": "rss:apple-ml",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-17T04:28:32.281Z",
     "fetchedAt": null,
     "tier": 1
@@ -42429,7 +42429,7 @@
       "knowledge-graph",
       "Cypher"
     ],
-    "engagement": 143,
+    "engagement": 144,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -43169,7 +43169,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-11-18T03:42:12.071Z",
     "fetchedAt": null,
     "tier": 1
@@ -44230,7 +44230,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 27,
+    "heat": 26,
     "firstSeen": "2026-11-18T03:42:12.071Z",
     "fetchedAt": null,
     "tier": 2
@@ -44319,7 +44319,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 37,
+    "heat": 36,
     "firstSeen": "2026-11-18T03:42:12.071Z",
     "fetchedAt": null,
     "tier": 1
@@ -44336,7 +44336,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 37,
+    "heat": 36,
     "firstSeen": "2026-11-18T03:42:12.071Z",
     "fetchedAt": null,
     "tier": 1
@@ -44909,7 +44909,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 27,
+    "heat": 26,
     "firstSeen": "2026-11-18T03:42:12.071Z",
     "fetchedAt": null,
     "tier": 2
@@ -46357,7 +46357,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 30,
+    "heat": 28,
     "firstSeen": "2026-11-19T03:23:04.805Z",
     "fetchedAt": null,
     "tier": 2
@@ -46705,7 +46705,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-11-19T03:23:04.805Z",
     "fetchedAt": null,
     "tier": 1
@@ -46743,7 +46743,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-11-19T03:23:04.805Z",
     "fetchedAt": null,
     "tier": 2
@@ -46879,7 +46879,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-11-19T03:23:04.805Z",
     "fetchedAt": null,
     "tier": 1
@@ -46964,7 +46964,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-11-19T03:23:04.805Z",
     "fetchedAt": null,
     "tier": 2
@@ -47015,7 +47015,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-11-19T03:23:04.805Z",
     "fetchedAt": null,
     "tier": 1
@@ -47066,7 +47066,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-11-19T03:23:04.805Z",
     "fetchedAt": null,
     "tier": 1
@@ -47168,7 +47168,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-11-19T03:23:04.805Z",
     "fetchedAt": null,
     "tier": 1
@@ -47287,7 +47287,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-11-19T03:23:04.805Z",
     "fetchedAt": null,
     "tier": 1
@@ -47541,7 +47541,7 @@
     "aiSelected": true,
     "origin": "rss:techreview-ai",
     "aiNote": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-11-19T03:23:04.805Z",
     "fetchedAt": null,
     "tier": 2
@@ -47626,7 +47626,7 @@
     "aiSelected": true,
     "origin": "rss:nvidia",
     "aiNote": null,
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-11-19T03:23:04.805Z",
     "fetchedAt": null,
     "tier": 1
@@ -47834,7 +47834,7 @@
     "aiSelected": true,
     "origin": "rss:techreview-ai",
     "aiNote": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-11-19T03:23:04.805Z",
     "fetchedAt": null,
     "tier": 2
@@ -47851,7 +47851,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-11-19T03:23:04.805Z",
     "fetchedAt": null,
     "tier": 2
@@ -48156,7 +48156,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-11-19T03:23:04.805Z",
     "fetchedAt": null,
     "tier": 1
@@ -48459,7 +48459,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 31,
+    "heat": 29,
     "firstSeen": "2026-11-19T03:23:04.805Z",
     "fetchedAt": null,
     "tier": 2
@@ -48695,7 +48695,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-11-19T03:23:04.805Z",
     "fetchedAt": null,
     "tier": 1
@@ -48712,7 +48712,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-11-19T03:23:04.805Z",
     "fetchedAt": null,
     "tier": 1
@@ -49227,12 +49227,12 @@
       "inference",
       "Python"
     ],
-    "engagement": 2978,
+    "engagement": 3013,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-11-22T02:12:22.188Z",
     "fetchedAt": null,
     "tier": 2
@@ -49454,7 +49454,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 2
@@ -50021,7 +50021,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 2
@@ -50038,7 +50038,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 2
@@ -50055,7 +50055,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 2
@@ -50076,7 +50076,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 2
@@ -50093,7 +50093,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 2
@@ -50165,7 +50165,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 2
@@ -50182,7 +50182,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 2
@@ -50199,7 +50199,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 1
@@ -50301,7 +50301,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 2
@@ -50318,7 +50318,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 2
@@ -50662,7 +50662,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 1
@@ -50789,7 +50789,7 @@
     "aiSelected": true,
     "origin": "rss:nvidia",
     "aiNote": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 1
@@ -50806,7 +50806,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 1
@@ -51170,7 +51170,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 25,
+    "heat": 24,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 2
@@ -51221,7 +51221,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 1
@@ -51501,7 +51501,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 1
@@ -51518,7 +51518,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 2
@@ -52078,7 +52078,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 1
@@ -52095,7 +52095,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 1
@@ -52112,7 +52112,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 1
@@ -52129,7 +52129,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 1
@@ -52146,7 +52146,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 2
@@ -53004,19 +53004,19 @@
   {
     "id": "gh-ysunyang4-nexus",
     "title": "ysunyang4/Nexus",
-    "summary": "Connect web AI assistants to local files, terminals, Git, and desktop tools through MCP, with user-controlled permissions.",
+    "summary": "A local runtime for AI agents — persistent execution with checkpoints and rollback for web AI, local LLMs, and MCP clients. Tasks, memory, and checkpoints are s…",
     "source": "GitHub",
     "sourceUrl": "https://github.com/ysunyang4/Nexus",
     "category": "ai-products",
     "publishedAt": "2026-11-13T13:46:21Z",
     "tags": [
       "ai-agent",
-      "browser-extension",
-      "chrome-extension",
+      "coding-agents",
+      "desktop-app",
       "llm",
       "TypeScript"
     ],
-    "engagement": 517,
+    "engagement": 525,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -53143,7 +53143,7 @@
     "aiSelected": true,
     "origin": "rss:apple-ml",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 1
@@ -53207,12 +53207,12 @@
       "claude-code",
       "Swift"
     ],
-    "engagement": 2320,
+    "engagement": 2396,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-11-20T03:10:52.170Z",
     "fetchedAt": null,
     "tier": 2
@@ -53434,7 +53434,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 2
@@ -53451,7 +53451,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 2
@@ -53468,7 +53468,7 @@
     "aiSelected": true,
     "origin": "rss:google-research",
     "aiNote": null,
-    "heat": 40,
+    "heat": 39,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 1
@@ -53502,7 +53502,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 2
@@ -53519,7 +53519,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 2
@@ -53536,7 +53536,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 2
@@ -53553,7 +53553,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 2
@@ -53591,7 +53591,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 2
@@ -53608,7 +53608,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 40,
+    "heat": 39,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 1
@@ -53625,7 +53625,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 2
@@ -53642,7 +53642,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 2
@@ -53676,7 +53676,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 2
@@ -53714,7 +53714,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 40,
+    "heat": 39,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 1
@@ -53850,7 +53850,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 2
@@ -53884,7 +53884,7 @@
     "aiSelected": true,
     "origin": "rss:techreview-ai",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 2
@@ -53977,7 +53977,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 32,
+    "heat": 30,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 2
@@ -54066,7 +54066,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 40,
+    "heat": 39,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 1
@@ -54375,7 +54375,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 40,
+    "heat": 39,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 1
@@ -54447,7 +54447,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 2
@@ -54532,7 +54532,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 1
@@ -54549,7 +54549,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 1
@@ -54566,7 +54566,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 1
@@ -54583,7 +54583,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 1
@@ -54600,7 +54600,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-21T03:11:55.431Z",
     "fetchedAt": null,
     "tier": 2
@@ -56351,7 +56351,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": null,
-    "heat": 30,
+    "heat": 29,
     "firstSeen": "2026-11-22T02:12:22.188Z",
     "fetchedAt": null,
     "tier": 2
@@ -57017,7 +57017,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 20,
+    "heat": 19,
     "firstSeen": "2026-11-22T02:12:22.188Z",
     "fetchedAt": null,
     "tier": 2
@@ -57233,7 +57233,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 33,
+    "heat": 31,
     "firstSeen": "2026-11-23T02:43:31.255Z",
     "fetchedAt": null,
     "tier": 2
@@ -57775,7 +57775,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 41,
+    "heat": 40,
     "firstSeen": "2026-11-23T02:43:31.255Z",
     "fetchedAt": null,
     "tier": 1
@@ -57950,7 +57950,7 @@
       "antigravity-cli",
       "TypeScript"
     ],
-    "engagement": 2752,
+    "engagement": 3031,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -58000,7 +58000,7 @@
       "antigravity",
       "JavaScript"
     ],
-    "engagement": 156,
+    "engagement": 158,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -58049,12 +58049,12 @@
       "codex",
       "TypeScript"
     ],
-    "engagement": 5872,
+    "engagement": 5435,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-23T02:43:31.255Z",
     "fetchedAt": null,
     "tier": 2
@@ -58295,7 +58295,7 @@
     "aiSelected": true,
     "origin": "rss:aws-ml",
     "aiNote": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 2
@@ -58380,7 +58380,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 2
@@ -58533,7 +58533,7 @@
     "aiSelected": true,
     "origin": "rss:simonwillison",
     "aiNote": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 2
@@ -58588,7 +58588,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 37,
+    "heat": 35,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 2
@@ -58656,7 +58656,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 2
@@ -58690,7 +58690,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 44,
+    "heat": 42,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 1
@@ -58707,7 +58707,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 44,
+    "heat": 42,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 1
@@ -58719,12 +58719,12 @@
     "source": "Anthropic",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QQWdUV21Fa2dHR25yU2RLd3Exd0ZQc3RERzMyZFBtWWhxS0NQZjlWR21rWXZqa3FYbmRlZEhPRGhXb19XR3UtTWd3YTdDR3JwM05VTzZoaW82UDdGQWNF?oc=5",
     "category": "ai-models",
-    "publishedAt": "2026-11-23T21:12:08.000Z",
+    "publishedAt": "2026-11-23T08:00:00.000Z",
     "image": null,
     "aiSelected": true,
     "origin": "rss:anthropic",
     "aiNote": null,
-    "heat": 44,
+    "heat": 41,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 1
@@ -58791,12 +58791,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 91,
+    "engagement": 92,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 27,
+    "heat": 26,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 2
@@ -59068,7 +59068,7 @@
     "aiSelected": true,
     "origin": "rss:techreview-ai",
     "aiNote": null,
-    "heat": 32,
+    "heat": 30,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 2
@@ -59085,7 +59085,7 @@
     "aiSelected": true,
     "origin": "rss:google-research",
     "aiNote": null,
-    "heat": 43,
+    "heat": 42,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 1
@@ -59157,7 +59157,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 43,
+    "heat": 42,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 1
@@ -59174,7 +59174,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 43,
+    "heat": 42,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 1
@@ -59276,7 +59276,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 2
@@ -59412,7 +59412,7 @@
     "aiSelected": true,
     "origin": "rss:importai",
     "aiNote": null,
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 2
@@ -59539,7 +59539,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 2
@@ -60150,7 +60150,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 43,
+    "heat": 41,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 1
@@ -60167,7 +60167,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 43,
+    "heat": 41,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 1
@@ -60239,7 +60239,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 43,
+    "heat": 41,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 1
@@ -60273,7 +60273,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 42,
+    "heat": 41,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 1
@@ -60290,7 +60290,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 2
@@ -60596,7 +60596,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 27,
+    "heat": 26,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 2
@@ -60657,7 +60657,7 @@
     "aiSelected": true,
     "origin": "rss:apple-ml",
     "aiNote": null,
-    "heat": 39,
+    "heat": 38,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 1
@@ -61029,12 +61029,12 @@
       "image-generation",
       "Python"
     ],
-    "engagement": 77,
+    "engagement": 91,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 21,
+    "heat": 22,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 2
@@ -61207,12 +61207,12 @@
       "android",
       "Python"
     ],
-    "engagement": 2853,
+    "engagement": 2970,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 2
@@ -61364,7 +61364,7 @@
       "short-video-generator",
       "TypeScript"
     ],
-    "engagement": 563,
+    "engagement": 569,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -61436,12 +61436,12 @@
       "agents",
       "JavaScript"
     ],
-    "engagement": 612,
+    "engagement": 1544,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 30,
+    "heat": 31,
     "firstSeen": "2026-11-24T05:59:23.481Z",
     "fetchedAt": null,
     "tier": 2
@@ -61564,7 +61564,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 2
@@ -61721,7 +61721,7 @@
     "aiSelected": true,
     "origin": "rss:wired-ai",
     "aiNote": null,
-    "heat": 33,
+    "heat": 31,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 2
@@ -61738,7 +61738,7 @@
     "aiSelected": true,
     "origin": "rss:marktechpost",
     "aiNote": null,
-    "heat": 33,
+    "heat": 31,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 2
@@ -61755,7 +61755,7 @@
     "aiSelected": true,
     "origin": "rss:simonwillison",
     "aiNote": null,
-    "heat": 33,
+    "heat": 31,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 2
@@ -61874,7 +61874,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 33,
+    "heat": 31,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 2
@@ -61925,7 +61925,7 @@
     "aiSelected": true,
     "origin": "rss:mit-news-ai",
     "aiNote": null,
-    "heat": 45,
+    "heat": 43,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 1
@@ -61963,7 +61963,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 2
@@ -61980,7 +61980,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 33,
+    "heat": 31,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 2
@@ -62099,7 +62099,7 @@
     "aiSelected": true,
     "origin": "rss:wired-ai",
     "aiNote": null,
-    "heat": 33,
+    "heat": 31,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 2
@@ -62116,7 +62116,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 33,
+    "heat": 31,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 2
@@ -62154,7 +62154,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 34,
+    "heat": 32,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 2
@@ -62188,7 +62188,7 @@
     "aiSelected": true,
     "origin": "rss:simonwillison",
     "aiNote": null,
-    "heat": 33,
+    "heat": 31,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 2
@@ -62349,7 +62349,7 @@
     "aiSelected": true,
     "origin": "rss:google-ai",
     "aiNote": null,
-    "heat": 45,
+    "heat": 43,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 1
@@ -62366,7 +62366,7 @@
     "aiSelected": true,
     "origin": "rss:wired-ai",
     "aiNote": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 2
@@ -62417,7 +62417,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 2
@@ -62451,7 +62451,7 @@
     "aiSelected": true,
     "origin": "rss:marktechpost",
     "aiNote": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 2
@@ -62485,7 +62485,7 @@
     "aiSelected": true,
     "origin": "rss:bensbites",
     "aiNote": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 2
@@ -62523,7 +62523,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 39,
+    "heat": 36,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 2
@@ -62540,7 +62540,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 44,
+    "heat": 43,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 1
@@ -62595,7 +62595,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 2
@@ -62797,7 +62797,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 44,
+    "heat": 43,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 1
@@ -62940,7 +62940,7 @@
     "aiSelected": true,
     "origin": "rss:wired-ai",
     "aiNote": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 2
@@ -63244,7 +63244,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 44,
+    "heat": 42,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 1
@@ -63261,7 +63261,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 44,
+    "heat": 42,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 1
@@ -63278,7 +63278,7 @@
     "aiSelected": true,
     "origin": "rss:openai",
     "aiNote": null,
-    "heat": 44,
+    "heat": 42,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 1
@@ -63295,7 +63295,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 2
@@ -63400,7 +63400,7 @@
     "aiSelected": true,
     "origin": "rss:anthropic",
     "aiNote": null,
-    "heat": 43,
+    "heat": 42,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 1
@@ -64095,12 +64095,12 @@
       "ai-assistant",
       "TypeScript"
     ],
-    "engagement": 748,
+    "engagement": 767,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 2
@@ -64472,7 +64472,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 2
@@ -64516,12 +64516,12 @@
       "ai-observability",
       "Python"
     ],
-    "engagement": 26,
+    "engagement": 27,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 19,
+    "heat": 18,
     "firstSeen": "2026-11-25T04:53:04.941Z",
     "fetchedAt": null,
     "tier": 2
@@ -64915,7 +64915,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 34,
+    "heat": 32,
     "firstSeen": "2026-11-26T04:08:28.776Z",
     "fetchedAt": null,
     "tier": 2
@@ -64932,7 +64932,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 34,
+    "heat": 32,
     "firstSeen": "2026-11-26T04:08:28.776Z",
     "fetchedAt": null,
     "tier": 2
@@ -64948,12 +64948,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 238,
+    "engagement": 239,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 36,
+    "heat": 33,
     "firstSeen": "2026-11-26T04:08:28.776Z",
     "fetchedAt": null,
     "tier": 2
@@ -64991,7 +64991,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 43,
+    "heat": 40,
     "firstSeen": "2026-11-26T04:08:28.776Z",
     "fetchedAt": null,
     "tier": 2
@@ -65322,7 +65322,7 @@
     "aiSelected": true,
     "origin": "rss:google-research",
     "aiNote": null,
-    "heat": 46,
+    "heat": 44,
     "firstSeen": "2026-11-26T04:08:28.776Z",
     "fetchedAt": null,
     "tier": 1
@@ -65339,7 +65339,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 34,
+    "heat": 32,
     "firstSeen": "2026-11-26T04:08:28.776Z",
     "fetchedAt": null,
     "tier": 2
@@ -65390,7 +65390,7 @@
     "aiSelected": true,
     "origin": "rss:anthropic",
     "aiNote": null,
-    "heat": 46,
+    "heat": 44,
     "firstSeen": "2026-11-26T04:08:28.776Z",
     "fetchedAt": null,
     "tier": 1
@@ -66032,7 +66032,7 @@
     "aiSelected": true,
     "origin": "rss:arstechnica-ai",
     "aiNote": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-26T04:08:28.776Z",
     "fetchedAt": null,
     "tier": 2
@@ -66150,7 +66150,7 @@
     "aiSelected": true,
     "origin": "rss:wired-ai",
     "aiNote": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-26T04:08:28.776Z",
     "fetchedAt": null,
     "tier": 2
@@ -66201,7 +66201,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 46,
+    "heat": 44,
     "firstSeen": "2026-11-26T04:08:28.776Z",
     "fetchedAt": null,
     "tier": 1
@@ -66218,7 +66218,7 @@
     "aiSelected": true,
     "origin": "rss:techreview-ai",
     "aiNote": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-26T04:08:28.776Z",
     "fetchedAt": null,
     "tier": 2
@@ -66252,7 +66252,7 @@
     "aiSelected": true,
     "origin": "rss:marktechpost",
     "aiNote": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-26T04:08:28.776Z",
     "fetchedAt": null,
     "tier": 2
@@ -66273,7 +66273,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 34,
+    "heat": 32,
     "firstSeen": "2026-11-26T04:08:28.776Z",
     "fetchedAt": null,
     "tier": 2
@@ -66370,7 +66370,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 45,
+    "heat": 43,
     "firstSeen": "2026-11-26T04:08:28.776Z",
     "fetchedAt": null,
     "tier": 1
@@ -66387,7 +66387,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-26T04:08:28.776Z",
     "fetchedAt": null,
     "tier": 2
@@ -66469,7 +66469,7 @@
     "aiSelected": true,
     "origin": "rss:deepmind",
     "aiNote": null,
-    "heat": 44,
+    "heat": 43,
     "firstSeen": "2026-11-26T04:08:28.776Z",
     "fetchedAt": null,
     "tier": 1
@@ -67320,12 +67320,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 468,
+    "engagement": 469,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 37,
+    "heat": 35,
     "firstSeen": "2026-11-26T04:08:28.776Z",
     "fetchedAt": null,
     "tier": 2
@@ -67342,7 +67342,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-26T04:08:28.776Z",
     "fetchedAt": null,
     "tier": 2
@@ -67427,7 +67427,7 @@
       "langfuse",
       "Python"
     ],
-    "engagement": 9,
+    "engagement": 10,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -67497,7 +67497,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 37,
+    "heat": 36,
     "firstSeen": "2026-11-26T04:08:28.776Z",
     "fetchedAt": null,
     "tier": 2
@@ -67517,7 +67517,7 @@
       "deepseek",
       "Python"
     ],
-    "engagement": 189,
+    "engagement": 196,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -67530,7 +67530,7 @@
   {
     "id": "gh-kaellee335-enterprise-support-agent-v2",
     "title": "KaelLee335/enterprise-support-agent-v2",
-    "summary": "面向电商售后场景的 Python Agent 全栈演示：FastAPI、SQLite、LangChain/LangGraph、Chroma RAG、Vue 与 Langfuse。涵盖租户权限、人工审批、MockShop/物流集成与评估。",
+    "summary": "面向电商售后场景的 Python Agent 全栈演示：FastAPI、SQLite、LangChain/LangGraph、PostgreSQL、pgvector、Chroma、RAG、Vue 与 Langfuse。涵盖租户权限、人工审批、MockShop/物流集成与评估。",
     "source": "GitHub",
     "sourceUrl": "https://github.com/KaelLee335/enterprise-support-agent-v2",
     "category": "ai-products",
@@ -67567,12 +67567,12 @@
       "claude-code",
       "Python"
     ],
-    "engagement": 1184,
+    "engagement": 1192,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-11-28T03:53:55.145Z",
     "fetchedAt": null,
     "tier": 2
@@ -67785,7 +67785,7 @@
     "aiSelected": true,
     "origin": "rss:marktechpost",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-11-27T04:13:53.610Z",
     "fetchedAt": null,
     "tier": 2
@@ -67853,7 +67853,7 @@
     "aiSelected": true,
     "origin": "rss:marktechpost",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-11-27T04:13:53.610Z",
     "fetchedAt": null,
     "tier": 2
@@ -67993,7 +67993,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-11-27T04:13:53.610Z",
     "fetchedAt": null,
     "tier": 2
@@ -68010,7 +68010,7 @@
     "aiSelected": true,
     "origin": "rss:marktechpost",
     "aiNote": null,
-    "heat": 35,
+    "heat": 33,
     "firstSeen": "2026-11-27T04:13:53.610Z",
     "fetchedAt": null,
     "tier": 2
@@ -68039,7 +68039,7 @@
   {
     "id": "rss:techcrunch-ai-94305b427e",
     "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-    "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+    "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand, and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
     "source": "TechCrunch",
     "sourceUrl": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
     "category": "industry",
@@ -68048,7 +68048,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": null,
-    "heat": 35,
+    "heat": 33,
     "firstSeen": "2026-11-27T04:13:53.610Z",
     "fetchedAt": null,
     "tier": 2
@@ -68119,12 +68119,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 446,
+    "engagement": 450,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 42,
+    "heat": 39,
     "firstSeen": "2026-11-27T04:13:53.610Z",
     "fetchedAt": null,
     "tier": 2
@@ -68234,7 +68234,7 @@
     "aiSelected": true,
     "origin": "rss:simonwillison",
     "aiNote": null,
-    "heat": 35,
+    "heat": 33,
     "firstSeen": "2026-11-27T04:13:53.610Z",
     "fetchedAt": null,
     "tier": 2
@@ -68250,12 +68250,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 312,
+    "engagement": 313,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 39,
+    "heat": 37,
     "firstSeen": "2026-11-27T04:13:53.610Z",
     "fetchedAt": null,
     "tier": 2
@@ -68323,7 +68323,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 47,
+    "heat": 45,
     "firstSeen": "2026-11-27T04:13:53.610Z",
     "fetchedAt": null,
     "tier": 1
@@ -68374,7 +68374,7 @@
     "aiSelected": true,
     "origin": "rss:wired-ai",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-27T04:13:53.610Z",
     "fetchedAt": null,
     "tier": 2
@@ -68484,7 +68484,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 40,
+    "heat": 37,
     "firstSeen": "2026-11-27T04:13:53.610Z",
     "fetchedAt": null,
     "tier": 2
@@ -68534,12 +68534,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 131,
+    "engagement": 132,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 32,
+    "heat": 30,
     "firstSeen": "2026-11-27T04:13:53.610Z",
     "fetchedAt": null,
     "tier": 2
@@ -68555,12 +68555,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 515,
+    "engagement": 516,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 42,
+    "heat": 40,
     "firstSeen": "2026-11-27T04:13:53.610Z",
     "fetchedAt": null,
     "tier": 2
@@ -68594,7 +68594,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 47,
+    "heat": 45,
     "firstSeen": "2026-11-27T04:13:53.610Z",
     "fetchedAt": null,
     "tier": 1
@@ -68611,7 +68611,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 34,
+    "heat": 32,
     "firstSeen": "2026-11-27T04:13:53.610Z",
     "fetchedAt": null,
     "tier": 2
@@ -69646,7 +69646,7 @@
       "diffusion-models",
       "Python"
     ],
-    "engagement": 52,
+    "engagement": 54,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -69672,7 +69672,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 31,
+    "heat": 29,
     "firstSeen": "2026-11-27T04:13:53.610Z",
     "fetchedAt": null,
     "tier": 2
@@ -70087,12 +70087,12 @@
       "diffusion-models",
       "Python"
     ],
-    "engagement": 140,
+    "engagement": 190,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 23,
+    "heat": 24,
     "firstSeen": "2026-11-27T04:13:53.610Z",
     "fetchedAt": null,
     "tier": 2
@@ -70112,12 +70112,12 @@
       "mysql",
       "Rust"
     ],
-    "engagement": 253,
+    "engagement": 258,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 29,
+    "heat": 30,
     "firstSeen": "2026-11-27T04:13:53.610Z",
     "fetchedAt": null,
     "tier": 2
@@ -70228,7 +70228,7 @@
       "edge-ai",
       "Python"
     ],
-    "engagement": 2644,
+    "engagement": 2991,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -70343,7 +70343,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 37,
+    "heat": 35,
     "firstSeen": "2026-11-28T03:53:55.145Z",
     "fetchedAt": null,
     "tier": 2
@@ -70432,7 +70432,7 @@
     "aiSelected": true,
     "origin": "rss:latentspace",
     "aiNote": null,
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-11-28T03:53:55.145Z",
     "fetchedAt": null,
     "tier": 2
@@ -70537,12 +70537,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 176,
+    "engagement": 180,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 35,
+    "heat": 33,
     "firstSeen": "2026-11-28T03:53:55.145Z",
     "fetchedAt": null,
     "tier": 2
@@ -70737,7 +70737,7 @@
     "aiSelected": true,
     "origin": "rss:theverge-ai",
     "aiNote": null,
-    "heat": 36,
+    "heat": 34,
     "firstSeen": "2026-11-28T03:53:55.145Z",
     "fetchedAt": null,
     "tier": 2
@@ -70846,12 +70846,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 817,
+    "engagement": 831,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 47,
+    "heat": 45,
     "firstSeen": "2026-11-28T03:53:55.145Z",
     "fetchedAt": null,
     "tier": 2
@@ -70919,7 +70919,7 @@
     "aiSelected": true,
     "origin": "rss:wired-ai",
     "aiNote": null,
-    "heat": 36,
+    "heat": 34,
     "firstSeen": "2026-11-28T03:53:55.145Z",
     "fetchedAt": null,
     "tier": 2
@@ -70956,12 +70956,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 213,
+    "engagement": 216,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 36,
+    "heat": 33,
     "firstSeen": "2026-11-28T03:53:55.145Z",
     "fetchedAt": null,
     "tier": 2
@@ -71029,7 +71029,7 @@
     "aiSelected": true,
     "origin": "rss:hf-blog",
     "aiNote": null,
-    "heat": 48,
+    "heat": 46,
     "firstSeen": "2026-11-28T03:53:55.145Z",
     "fetchedAt": null,
     "tier": 1
@@ -71046,7 +71046,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-11-28T03:53:55.145Z",
     "fetchedAt": null,
     "tier": 2
@@ -71127,14 +71127,14 @@
       "avx2",
       "bare-metal",
       "llm",
-      "Python"
+      "Assembly"
     ],
-    "engagement": 3772,
+    "engagement": 4402,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 45,
+    "heat": 43,
     "firstSeen": "2026-11-28T03:53:55.145Z",
     "fetchedAt": null,
     "tier": 2
@@ -71150,12 +71150,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 124,
+    "engagement": 125,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 30,
+    "heat": 29,
     "firstSeen": "2026-11-28T03:53:55.145Z",
     "fetchedAt": null,
     "tier": 2
@@ -71219,12 +71219,12 @@
       "diffusion-models",
       "Python"
     ],
-    "engagement": 10,
+    "engagement": 11,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 22,
+    "heat": 21,
     "firstSeen": "2026-11-28T03:53:55.145Z",
     "fetchedAt": null,
     "tier": 2
@@ -71469,7 +71469,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 23,
+    "heat": 22,
     "firstSeen": "2026-11-28T03:53:55.145Z",
     "fetchedAt": null,
     "tier": 2
@@ -71489,12 +71489,12 @@
       "deepseek-harness",
       "Swift"
     ],
-    "engagement": 478,
+    "engagement": 489,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 27,
+    "heat": 28,
     "firstSeen": "2026-11-28T03:53:55.145Z",
     "fetchedAt": null,
     "tier": 2
@@ -71647,7 +71647,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": null,
-    "heat": 38,
+    "heat": 36,
     "firstSeen": "2026-11-29T03:02:01.190Z",
     "fetchedAt": null,
     "tier": 2
@@ -71663,12 +71663,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 74,
+    "engagement": 78,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 31,
+    "heat": 29,
     "firstSeen": "2026-11-29T03:02:01.190Z",
     "fetchedAt": null,
     "tier": 2
@@ -71685,7 +71685,7 @@
     "aiSelected": true,
     "origin": "rss:theverge-ai",
     "aiNote": null,
-    "heat": 38,
+    "heat": 36,
     "firstSeen": "2026-11-29T03:02:01.190Z",
     "fetchedAt": null,
     "tier": 2
@@ -71719,7 +71719,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": null,
-    "heat": 38,
+    "heat": 36,
     "firstSeen": "2026-11-29T03:02:01.190Z",
     "fetchedAt": null,
     "tier": 2
@@ -71736,7 +71736,7 @@
     "aiSelected": true,
     "origin": "rss:simonwillison",
     "aiNote": null,
-    "heat": 38,
+    "heat": 36,
     "firstSeen": "2026-11-29T03:02:01.190Z",
     "fetchedAt": null,
     "tier": 2
@@ -71757,7 +71757,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-29T03:02:01.190Z",
     "fetchedAt": null,
     "tier": 2
@@ -71790,7 +71790,7 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 59,
+    "engagement": 60,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
@@ -71862,12 +71862,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 143,
+    "engagement": 149,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 36,
+    "heat": 33,
     "firstSeen": "2026-11-29T03:02:01.190Z",
     "fetchedAt": null,
     "tier": 2
@@ -71883,12 +71883,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 47,
+    "engagement": 48,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 25,
+    "heat": 24,
     "firstSeen": "2026-11-29T03:02:01.190Z",
     "fetchedAt": null,
     "tier": 2
@@ -71905,7 +71905,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": null,
-    "heat": 37,
+    "heat": 36,
     "firstSeen": "2026-11-29T03:02:01.190Z",
     "fetchedAt": null,
     "tier": 2
@@ -71955,12 +71955,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 181,
+    "engagement": 189,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 37,
+    "heat": 35,
     "firstSeen": "2026-11-29T03:02:01.190Z",
     "fetchedAt": null,
     "tier": 2
@@ -72010,12 +72010,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 319,
+    "engagement": 323,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 42,
+    "heat": 39,
     "firstSeen": "2026-11-29T03:02:01.190Z",
     "fetchedAt": null,
     "tier": 2
@@ -72065,12 +72065,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 984,
+    "engagement": 997,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 49,
+    "heat": 47,
     "firstSeen": "2026-11-29T03:02:01.190Z",
     "fetchedAt": null,
     "tier": 2
@@ -72087,7 +72087,7 @@
     "aiSelected": true,
     "origin": "rss:marktechpost",
     "aiNote": null,
-    "heat": 37,
+    "heat": 35,
     "firstSeen": "2026-11-29T03:02:01.190Z",
     "fetchedAt": null,
     "tier": 2
@@ -72142,7 +72142,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 23,
+    "heat": 22,
     "firstSeen": "2026-11-29T03:02:01.190Z",
     "fetchedAt": null,
     "tier": 2
@@ -72167,7 +72167,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-29T03:02:01.190Z",
     "fetchedAt": null,
     "tier": 2
@@ -72192,7 +72192,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-29T03:02:01.190Z",
     "fetchedAt": null,
     "tier": 2
@@ -72209,7 +72209,7 @@
     "aiSelected": true,
     "origin": "rss:simonwillison",
     "aiNote": null,
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-29T03:02:01.190Z",
     "fetchedAt": null,
     "tier": 2
@@ -72234,7 +72234,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 22,
+    "heat": 21,
     "firstSeen": "2026-11-29T03:02:01.190Z",
     "fetchedAt": null,
     "tier": 2
@@ -72275,7 +72275,7 @@
       "playwright",
       "Python"
     ],
-    "engagement": 423,
+    "engagement": 436,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -72350,12 +72350,12 @@
       "llm",
       "C"
     ],
-    "engagement": 1169,
+    "engagement": 1176,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 30,
+    "heat": 29,
     "firstSeen": "2026-11-29T03:02:01.190Z",
     "fetchedAt": null,
     "tier": 2
@@ -72490,12 +72490,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 65,
+    "engagement": 286,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 30,
+    "heat": 40,
     "firstSeen": "2026-11-30T03:25:21.469Z",
     "fetchedAt": null,
     "tier": 2
@@ -72528,12 +72528,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 189,
+    "engagement": 523,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 40,
+    "heat": 46,
     "firstSeen": "2026-11-30T03:25:21.469Z",
     "fetchedAt": null,
     "tier": 2
@@ -72550,7 +72550,7 @@
     "aiSelected": true,
     "origin": "rss:sspai",
     "aiNote": null,
-    "heat": 25,
+    "heat": 23,
     "firstSeen": "2026-11-30T03:25:21.469Z",
     "fetchedAt": null,
     "tier": 3
@@ -72567,7 +72567,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": null,
-    "heat": 40,
+    "heat": 37,
     "firstSeen": "2026-11-30T03:25:21.469Z",
     "fetchedAt": null,
     "tier": 2
@@ -72600,12 +72600,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 285,
+    "engagement": 291,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 44,
+    "heat": 41,
     "firstSeen": "2026-11-30T03:25:21.469Z",
     "fetchedAt": null,
     "tier": 2
@@ -72622,7 +72622,7 @@
     "aiSelected": true,
     "origin": "rss:theverge-ai",
     "aiNote": null,
-    "heat": 40,
+    "heat": 37,
     "firstSeen": "2026-11-30T03:25:21.469Z",
     "fetchedAt": null,
     "tier": 2
@@ -72639,7 +72639,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": null,
-    "heat": 40,
+    "heat": 37,
     "firstSeen": "2026-11-30T03:25:21.469Z",
     "fetchedAt": null,
     "tier": 2
@@ -72655,12 +72655,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 282,
+    "engagement": 643,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 43,
+    "heat": 48,
     "firstSeen": "2026-11-30T03:25:21.469Z",
     "fetchedAt": null,
     "tier": 2
@@ -72676,12 +72676,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 41,
+    "engagement": 51,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 25,
+    "heat": 26,
     "firstSeen": "2026-11-30T03:25:21.469Z",
     "fetchedAt": null,
     "tier": 2
@@ -72715,7 +72715,7 @@
     "aiSelected": true,
     "origin": "rss:techcrunch-ai",
     "aiNote": null,
-    "heat": 39,
+    "heat": 37,
     "firstSeen": "2026-11-30T03:25:21.469Z",
     "fetchedAt": null,
     "tier": 2
@@ -72765,12 +72765,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 561,
+    "engagement": 595,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 49,
+    "heat": 47,
     "firstSeen": "2026-11-30T03:25:21.469Z",
     "fetchedAt": null,
     "tier": 2
@@ -72787,7 +72787,7 @@
     "aiSelected": true,
     "origin": "rss:thedecoder",
     "aiNote": null,
-    "heat": 39,
+    "heat": 37,
     "firstSeen": "2026-11-30T03:25:21.469Z",
     "fetchedAt": null,
     "tier": 2
@@ -72803,12 +72803,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 92,
+    "engagement": 94,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 33,
+    "heat": 32,
     "firstSeen": "2026-11-30T03:25:21.469Z",
     "fetchedAt": null,
     "tier": 2
@@ -72825,7 +72825,7 @@
     "aiSelected": true,
     "origin": "rss:thedecoder",
     "aiNote": null,
-    "heat": 39,
+    "heat": 37,
     "firstSeen": "2026-11-30T03:25:21.469Z",
     "fetchedAt": null,
     "tier": 2
@@ -72858,12 +72858,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 615,
+    "engagement": 663,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 50,
+    "heat": 47,
     "firstSeen": "2026-11-30T03:25:21.469Z",
     "fetchedAt": null,
     "tier": 2
@@ -72913,12 +72913,12 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 72,
+    "engagement": 76,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-11-30T03:25:21.469Z",
     "fetchedAt": null,
     "tier": 2
@@ -72969,7 +72969,7 @@
     "aiSelected": true,
     "origin": "rss:marktechpost",
     "aiNote": null,
-    "heat": 38,
+    "heat": 36,
     "firstSeen": "2026-11-30T03:25:21.469Z",
     "fetchedAt": null,
     "tier": 2
@@ -73053,7 +73053,7 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 60,
+    "engagement": 61,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
@@ -73099,7 +73099,7 @@
       "dinov3",
       "Python"
     ],
-    "engagement": 7,
+    "engagement": 8,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -73741,7 +73741,7 @@
       "llm",
       "Python"
     ],
-    "engagement": 1120,
+    "engagement": 1211,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
