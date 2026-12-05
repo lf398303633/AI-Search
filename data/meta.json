@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-04T11:02:29.985Z",
-  "count": 782,
+  "fetchedAt": "2026-12-05T03:38:12.113Z",
+  "count": 807,
   "sources": {
     "hf-papers": 50,
     "github": 80,
-    "hackernews": 126,
+    "hackernews": 127,
     "rss:openai": 20,
-    "rss:anthropic": 0,
+    "rss:anthropic": 20,
     "rss:meta-ai": 20,
     "rss:google-ai": 20,
     "rss:deepmind": 20,
@@ -44,15 +44,14 @@
     "rss:qbitai": 10,
     "rss:jiqizhixin": 20,
     "rss:xinzhiyuan": 20,
-    "rss:geekpark": 16,
+    "rss:geekpark": 15,
     "rss:36kr": 0,
-    "rss:infoq": 11,
+    "rss:infoq": 15,
     "rss:sspai": 2,
     "rss:ithome": 5,
     "arxiv": 20
   },
   "errors": {
-    "rss:anthropic": "HTTP 429 Too Many Requests <- https://news.google.com/rss/search?q=site:anthropic.com&hl=en-US&gl=US&ceid=US:en",
     "rss:venturebeat-ai": "HTTP 429 Too Many Requests <- https://venturebeat.com/category/ai/feed/"
   }
 }
