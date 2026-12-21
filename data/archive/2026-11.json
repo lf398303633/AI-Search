@@ -6753,7 +6753,7 @@
     "aiSelected": true,
     "origin": "rss:msr",
     "aiNote": null,
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-11-04T02:18:28.555Z",
     "fetchedAt": null,
     "tier": 1
@@ -13762,7 +13762,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 21,
+    "heat": 20,
     "firstSeen": "2026-11-06T02:24:12.749Z",
     "fetchedAt": null,
     "tier": 2
@@ -34622,7 +34622,7 @@
     "origin": "hackernews",
     "aiNote": null,
     "image": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-11-14T02:25:43.088Z",
     "fetchedAt": null,
     "tier": 2
@@ -37858,7 +37858,7 @@
     "aiSelected": true,
     "origin": "rss:interconnects",
     "aiNote": null,
-    "heat": 23,
+    "heat": 22,
     "firstSeen": "2026-11-15T01:53:13.317Z",
     "fetchedAt": null,
     "tier": 2
@@ -66387,7 +66387,7 @@
     "aiSelected": true,
     "origin": "rss:tldr-ai",
     "aiNote": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-11-26T04:08:28.776Z",
     "fetchedAt": null,
     "tier": 2
@@ -69651,7 +69651,7 @@
     "origin": "github",
     "aiNote": null,
     "image": null,
-    "heat": 18,
+    "heat": 17,
     "firstSeen": "2026-11-27T04:13:53.610Z",
     "fetchedAt": null,
     "tier": 2
@@ -71129,7 +71129,7 @@
       "gpu",
       "Assembly"
     ],
-    "engagement": 9025,
+    "engagement": 9221,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
